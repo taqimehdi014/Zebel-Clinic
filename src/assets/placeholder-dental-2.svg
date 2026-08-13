@@ -1,0 +1,21 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1200" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F9FCFC"/>
+      <stop offset="1" stop-color="#D9ECEE"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg2)"/>
+  <circle cx="975" cy="210" r="120" fill="#319EA1" fill-opacity="0.14"/>
+  <rect x="155" y="120" width="890" height="650" rx="36" fill="#FFFFFF"/>
+  <rect x="210" y="210" width="350" height="380" rx="30" fill="#E9F6F7"/>
+  <rect x="620" y="210" width="350" height="380" rx="30" fill="#F5FBFC"/>
+  <path d="M396 490C396 420.298 452.298 364 522 364H606C675.702 364 732 420.298 732 490V520C732 589.702 675.702 646 606 646H522C452.298 646 396 589.702 396 520V490Z" fill="#053242" fill-opacity="0.05"/>
+  <path d="M730 235H880C914.242 235 942 262.758 942 297V527C942 561.242 914.242 589 880 589H730V235Z" fill="#319EA1" fill-opacity="0.12"/>
+  <rect x="710" y="255" width="180" height="18" rx="9" fill="#319EA1" fill-opacity="0.8"/>
+  <rect x="710" y="290" width="220" height="14" rx="7" fill="#053242" fill-opacity="0.12"/>
+  <rect x="710" y="318" width="180" height="14" rx="7" fill="#053242" fill-opacity="0.12"/>
+  <path d="M470 445C470 384.826 519.826 335 580 335H610C670.174 335 720 384.826 720 445V529C720 589.174 670.174 639 610 639H580C519.826 639 470 589.174 470 529V445Z" fill="#319EA1" fill-opacity="0.2"/>
+  <path d="M519 453C519 415.386 549.386 385 587 385H603C640.614 385 671 415.386 671 453V519C671 556.614 640.614 587 603 587H587C549.386 587 519 556.614 519 519V453Z" fill="#FFFFFF" fill-opacity="0.9"/>
+  <text x="205" y="680" fill="#053242" font-family="Arial, sans-serif" font-size="42" font-weight="700">Modern Dental Care</text>
+</svg>

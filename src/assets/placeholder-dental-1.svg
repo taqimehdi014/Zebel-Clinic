@@ -1,0 +1,29 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1200" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E9F6F7"/>
+      <stop offset="1" stop-color="#B6D8DC"/>
+    </linearGradient>
+    <linearGradient id="card1" x1="160" y1="180" x2="1030" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#DDEEF1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg1)"/>
+  <circle cx="915" cy="165" r="130" fill="#319EA1" fill-opacity="0.14"/>
+  <circle cx="250" cy="680" r="170" fill="#053242" fill-opacity="0.06"/>
+  <rect x="180" y="140" width="840" height="620" rx="38" fill="url(#card1)"/>
+  <rect x="265" y="255" width="240" height="300" rx="120" fill="#319EA1" fill-opacity="0.14"/>
+  <path d="M402 232C402 205.49 423.49 184 450 184H540C566.51 184 588 205.49 588 232V332C588 358.51 566.51 380 540 380H450C423.49 380 402 358.51 402 332V232Z" fill="#053242" fill-opacity="0.08"/>
+  <path d="M434 255H556C592.451 255 621.945 284.494 621.945 320.945V394.49C621.945 433.052 590.509 464.488 551.947 464.488H438.053C399.491 464.488 368.055 433.052 368.055 394.49V320.945C368.055 284.494 397.549 255 434 255Z" fill="#053242" fill-opacity="0.1"/>
+  <path d="M500 358C560.189 358 609 408.318 609 468.5C609 528.682 560.189 579 500 579C439.811 579 391 528.682 391 468.5C391 408.318 439.811 358 500 358Z" fill="#319EA1" fill-opacity="0.24"/>
+  <path d="M525.5 325C547.3 325 565 342.7 565 364.5V466.5C565 488.3 547.3 506 525.5 506H474.5C452.7 506 435 488.3 435 466.5V364.5C435 342.7 452.7 325 474.5 325H525.5Z" fill="#FFFFFF" fill-opacity="0.88"/>
+  <path d="M472 406C489.284 406 503.5 420.216 503.5 437.5C503.5 454.784 489.284 469 472 469C454.716 469 440.5 454.784 440.5 437.5C440.5 420.216 454.716 406 472 406Z" fill="#319EA1" fill-opacity="0.18"/>
+  <path d="M526 406C543.284 406 557.5 420.216 557.5 437.5C557.5 454.784 543.284 469 526 469C508.716 469 494.5 454.784 494.5 437.5C494.5 420.216 508.716 406 526 406Z" fill="#053242" fill-opacity="0.14"/>
+  <rect x="710" y="260" width="210" height="18" rx="9" fill="#319EA1" fill-opacity="0.8"/>
+  <rect x="710" y="305" width="250" height="14" rx="7" fill="#053242" fill-opacity="0.12"/>
+  <rect x="710" y="338" width="230" height="14" rx="7" fill="#053242" fill-opacity="0.12"/>
+  <rect x="710" y="478" width="185" height="150" rx="16" fill="#319EA1" fill-opacity="0.18"/>
+  <path d="M735 520C745.193 490.393 772.147 470 802.5 470C833.933 470 862.029 492.251 870.5 521.5L885 570H720L735 520Z" fill="#053242" fill-opacity="0.1"/>
+  <text x="710" y="635" fill="#053242" font-family="Arial, sans-serif" font-size="42" font-weight="700">Zebel Clinic</text>
+</svg>
