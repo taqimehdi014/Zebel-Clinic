@@ -725,6 +725,147 @@ main {
   .about-hero p { font-size: 1rem; line-height: 1.6; }
 }
 
+/* Mobile & Tablet specific fixes for About page and footer (<= 767px) */
+@media (max-width: 767px) {
+  /* Global safety */
+  .container { width: calc(100% - 40px); }
+  img { max-width: 100%; height: auto; }
+
+  /* ABOUT HERO (mobile) — keep content, reduce whitespace, comfortable horizontal padding */
+  .about-hero {
+    padding: 48px 0 56px; /* mobile top/bottom */
+  }
+  .about-hero .about-hero-inner { padding: 0 20px; }
+  .about-hero .about-heading { font-size: 2.3rem; line-height: 1.12; }
+  .about-hero p { font-size: 1.0625rem; line-height: 1.65; max-width: 700px; }
+
+  /* OUR MISSION — mobile: single column with TEXT first, IMAGE last */
+  /* Desktop placement for new mission markup: heading, image, body grouped in second column */
+  .about-page .mission-section .split-layout.reversed {
+    display: grid !important;
+    grid-template-columns: 1.05fr 0.95fr !important;
+    grid-template-rows: auto auto !important;
+    gap: 48px !important;
+    align-items: center !important;
+  }
+
+  .about-page .mission-section .image-panel {
+    grid-column: 1 / 2;
+    grid-row: 1 / span 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 12px;
+  }
+
+  .about-page .mission-section .mission-heading,
+  .about-page .mission-section .mission-body {
+    grid-column: 2 / 3;
+    grid-row: auto;
+  }
+
+  /* MOBILE: single column in the requested order: heading, image, paragraph, checklist */
+  .about-page .mission-section .split-layout.reversed.mobile-stack,
+  .about-page .mission-section .split-layout.reversed {
+    /* keep as grid for desktop by default; mobile overrides below */
+  }
+
+  @media (max-width: 767px) {
+    .about-page .mission-section .split-layout.reversed {
+      display: flex !important;
+      flex-direction: column !important; /* DOM order is mission-heading, image-panel, mission-body */
+      align-items: stretch !important;
+      gap: 28px !important;
+      padding-top: 32px !important;
+      padding-bottom: 32px !important;
+    }
+
+    .about-page .mission-section .mission-heading {
+      width: 100%;
+      padding: 0 20px;
+      box-sizing: border-box;
+    }
+
+    .about-page .mission-section .mission-heading h2 {
+      font-size: 2.25rem; /* ~36px */
+      line-height: 1.12;
+      margin: 0 0 0 0;
+      padding: 0;
+      text-align: left;
+    }
+
+    .about-page .mission-section .image-panel {
+      width: 100%;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      min-height: 180px; /* reserve vertical space so image appears below heading before load */
+    }
+
+    .about-page .mission-section .image-panel img {
+      width: 100%;
+      max-width: 420px; /* keep image reasonably large on mobile */
+      height: auto;
+      object-fit: contain;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+      border-radius: 24px;
+    }
+
+    .about-page .mission-section .mission-body {
+      width: 100%;
+      max-width: none;
+      padding: 0 20px;
+      box-sizing: border-box;
+    }
+
+    .about-page .mission-section .mission-body p {
+      margin: 24px 0 22px 0; /* image -> paragraph spacing ~24–32px */
+      font-size: 1.0625rem; /* ~17px */
+      line-height: 1.6;
+      width: 100%;
+    }
+
+    .about-page .mission-section .mission-body .check-list {
+      width: 100%;
+      padding: 0 0 0 0;
+      box-sizing: border-box;
+      margin: 0;
+    }
+
+    .about-page .mission-section .mission-body .check-list li {
+      margin-bottom: 14px; /* checklist item spacing 12–16px */
+      padding-left: 28px;
+      font-size: 1rem;
+    }
+  }
+
+  /* FOOTER mobile stacking */
+  .site-footer .footer-grid {
+    grid-template-columns: 1fr !important;
+    gap: 12px !important;
+    text-align: left;
+  }
+
+  .site-footer .footer-grid > div { padding: 12px 0; }
+
+  .site-footer .footer-bottom {
+    padding: 12px 0;
+  }
+
+  .footer-bottom-inner {
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .footer-links li { margin-bottom: 10px; }
+  .footer-links a { display: inline-block; }
+  .footer-copy { margin-top: 8px; }
+}
+
 /* Reduce extra page wrapper padding only on the About page so hero sits naturally below navbar */
 .page-shell.about-page {
   padding-top: 0; /* avoid stacking with .about-hero padding */
@@ -896,6 +1037,79 @@ main {
   height: 280px;
   object-fit: cover;
   object-position: center top;
+}
+
+/* Strong mobile overrides placed at end to ensure correct ordering and sizing */
+@media (max-width: 767px) {
+  .about-page .mission-section .split-layout.reversed {
+    display: flex !important;
+    flex-direction: column !important; /* DOM order: mission-heading, image-panel, mission-body */
+    align-items: stretch !important;
+    gap: 28px !important;
+    padding-top: 32px !important;
+    padding-bottom: 32px !important;
+  }
+
+  .about-page .mission-section .mission-heading {
+    width: 100%;
+    padding: 0 20px;
+    box-sizing: border-box;
+  }
+
+  .about-page .mission-section .mission-heading h2 {
+    font-size: 2.25rem; /* ~36px */
+    line-height: 1.12;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+  }
+
+  .about-page .mission-section .image-panel {
+    width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    display: flex !important;
+    justify-content: center !important;
+    min-height: 180px !important; /* reserve space so image sits below heading */
+  }
+
+  .about-page .mission-section .image-panel img {
+    width: 100% !important;
+    max-width: 420px !important;
+    height: auto !important;
+    object-fit: contain !important;
+    display: block !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    border-radius: 24px !important;
+  }
+
+  .about-page .mission-section .mission-body {
+    width: 100% !important;
+    max-width: none !important;
+    padding: 0 20px !important;
+    box-sizing: border-box !important;
+  }
+
+  .about-page .mission-section .mission-body p {
+    margin: 24px 0 22px 0 !important;
+    font-size: 1.0625rem !important; /* ~17px */
+    line-height: 1.6 !important;
+    width: 100% !important;
+  }
+
+  .about-page .mission-section .mission-body .check-list {
+    width: 100% !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
+    margin: 0 !important;
+  }
+
+  .about-page .mission-section .mission-body .check-list li {
+    margin-bottom: 14px !important;
+    padding-left: 28px !important;
+    font-size: 1rem !important;
+  }
 }
 
 .doctor-card-body,

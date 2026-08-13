@@ -476,11 +476,15 @@ function AboutPage() {
 
       <section className="section-block section-soft mission-section">
         <div className="container split-layout reversed">
+          <div className="mission-heading">
+            <h2>Our mission</h2>
+          </div>
+
           <div className="image-panel">
             <img src="/Heroabout.png" alt="Our mission" loading="lazy" />
           </div>
-          <div>
-            <h2>Our mission</h2>
+
+          <div className="mission-body">
             <p>
               To provide a premium dental experience rooted in trust, comfort and clinical excellence. We aim to help patients feel informed and confident about every step of their treatment.
             </p>
